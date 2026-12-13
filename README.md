@@ -12,7 +12,7 @@
 * **Aylar üzrə Gəlir** — aylıq gəlir dinamikası
 * **Slicer-lər və Report Connections** — filtrlər vasitəsilə KPI kartlarının və PivotChart-ların sinxron yenilənməsi
 ## Dashboard Görüntüsü
-![AZAL Excel Dashboard](dashboard.png)
+Beynəlxalq Hava Yolları- Uçuş və satış analitikası.png
 ## Fayl Strukturu
 * `DASHBOARD` — əsas vizuallar, KPI kartları və Slicer-lər
 * `Sheet1` / `Sheet3` — KPI və qrafiklər üçün PivotTable hesablamaları
