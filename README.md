@@ -16,4 +16,4 @@
 ## Fayl Strukturu
 * `DASHBOARD` — əsas vizuallar, KPI kartları və Slicer-lər
 * `Sheet1` / `Sheet3` — KPI və qrafiklər üçün PivotTable hesablamaları
-* `AZAL_Ucus_Melumatlari` — əsas uçuş və satış məlumat bazası
+* `Beynəlxal Hava Yolları_Melumatlari` — əsas uçuş və satış məlumat bazası
