@@ -1,1 +1,1 @@
-# Beynelxalq-Hava-Yollari-flight-sales-excel-dashboard
+# Beynəlxalq-Hava-Yolları-flight-sales-excel-dashboard
